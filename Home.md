@@ -4,8 +4,18 @@
 * The temperature/humidity module will act as a slave and send the temperature to the central gateway in the following conditions:
    * on demand- the gateway checks the sensor status by asking for a set of information (UDS like DIDs)
    * on temperature change - request to the gateway to control the heat
-
 * The temperature/humidity software will support startup checks that will verify the microcontroller's and sensor's capability of performing.
+* The temperature sensors shall be compact.
+* The temperature sensors shall be powered by battery - preferably rechargeable
+* The temperature sensors shall be enclosed within a plastic case.
+* The temperature sensors shall communicate with the gateway using a wireless protocol.
+* The wireless protocol shall be chosen based on the power consumption, price and security. The following protocols shall be analyzed:wifi, ble, radio, zigbee…
+* The temperature sensors shall measure the air temperature(and humidity if possible) and transmit the value to the gateway every couple of minutes or on change - every 0.1 degrees resolution.
+* The time interval and temperature activation threshold values shall be calibratable using the APP or the web interface
+* The temperature sensors software shall be upgradeable over the air. Proposal to use the UDS flashing algorithm
+* The temperature sensors shall be easily diagnosed using UDS like services based on user authentication.
+* Each new temperature sensor shall be registered in the gateway by using app or the webinterface.
+
 
 ## List of materials
 
