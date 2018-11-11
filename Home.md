@@ -1,4 +1,4 @@
-# Basic requiremens for the temperature sensor
+# Temperature sensor
 
 * Prio1: the device shall be modular. It shall be very easy to exchange any component. TBD The plastic case can be initially done using a 3D printer. 
 * The temperature/humidity module will act as a slave and send the temperature to the central gateway in the following conditions:
